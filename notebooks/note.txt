@@ -1,0 +1,1 @@
+dans l'echantillage : essayer de remplacer gridSearch avec beyesean optimization
