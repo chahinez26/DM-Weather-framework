@@ -1,0 +1,2 @@
+GridSearch : etst tt les combinaison 
+Baysiene otimisation : elle va aprendre les relation entre les different de  
