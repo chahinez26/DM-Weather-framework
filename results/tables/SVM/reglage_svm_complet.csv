@@ -1,0 +1,5 @@
+C,gamma,mean_test_macro_F1,std_test_macro_F1,mean_test_accuracy,std_test_accuracy
+10,0.3,0.9417,0.0027,0.9466,0.0023
+1,0.3,0.9201,0.0029,0.9271,0.0026
+10,scale,0.9187,0.0018,0.926,0.0019
+1,scale,0.8999,0.0009,0.9084,0.0007
