@@ -1,0 +1,21 @@
+{
+    "2015": {
+        "n_components": 4,
+        "explained_variance_ratio_sum": 0.9759632193599415,
+        "explained_variance_ratio": [
+            0.7443859935249276,
+            0.11092333604665676,
+            0.0893911544049621,
+            0.03126273538339493
+        ]
+    },
+    "2025": {
+        "n_components": 3,
+        "explained_variance_ratio_sum": 0.9593375447530176,
+        "explained_variance_ratio": [
+            0.7070588980603454,
+            0.16159429975078324,
+            0.090684346941889
+        ]
+    }
+}
