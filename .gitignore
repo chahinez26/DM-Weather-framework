@@ -18,3 +18,8 @@ results/models_ensemble
 results/models
 results/predictions_test
 results/Adaboost_models
+results/ensemble_models/
+results/tables/sampling/
+results/tables/comparaison/
+results/figures/sampling/
+results/figures/comparaison/

@@ -7,5 +7,9 @@ pandas
 numpy
 matplotlib
 seaborn
-scikit-learn
+scipy
+pyarrow
+joblib
+imbalanced-learn
+scikit-optimize
 ipykernel
